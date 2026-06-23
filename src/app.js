@@ -1356,9 +1356,8 @@ async function submitForm() {
   }
 
   try {
-    // You can get a free Access Key instantly at https://web3forms.com/
-    // Replace the value below with your actual key to receive email alerts
-    const accessKey = "YOUR_ACCESS_KEY_HERE"; 
+    // Access key is loaded from .env file (VITE_WEB3FORMS_KEY) — never hardcoded
+    const accessKey = import.meta.env.VITE_WEB3FORMS_KEY;
 
     // We send form data using Fetch in the background
     await fetch('https://api.web3forms.com/submit', {
@@ -1368,7 +1367,7 @@ async function submitForm() {
         'Accept': 'application/json'
       },
       body: JSON.stringify({
-        access_key: accessKey === "YOUR_ACCESS_KEY_HERE" ? "00000000-0000-0000-0000-000000000000" : accessKey,
+        access_key: accessKey,
         name: name,
         phone: phone,
         course: course,
