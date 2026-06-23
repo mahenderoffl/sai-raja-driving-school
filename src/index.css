@@ -1605,7 +1605,7 @@ body {
 /* ─── Hero Video Watermark ────────────────────────────────────── */
 .hero-video-watermark {
   position: absolute;
-  bottom: 10px;
+  bottom: 32px;
   right: 60px;
   z-index: 10;
   pointer-events: none;
@@ -1643,7 +1643,7 @@ body {
 
 @media (max-width: 768px) {
   .hero-video-watermark {
-    bottom: 10px;
+    bottom: 32px;
     right: 10px;
     padding: 6px 12px 6px 8px;
     box-shadow: 0 0 0 5px rgb(8, 8, 13), 0 4px 16px rgba(0,0,0,0.9);
