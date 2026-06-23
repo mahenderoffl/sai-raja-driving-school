@@ -590,6 +590,17 @@ function getHTML() {
               </div>
             </a>
 
+            <a href="mailto:sairajadrivingschool.hyd@gmail.com" class="contact-card" id="contact-email" style="text-decoration: none; color: inherit;">
+              <div class="contact-icon" style="background: rgba(255,59,48,0.12); border-color: rgba(255,59,48,0.25); display: flex; align-items: center; justify-content: center;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg" style="width: 26px; height: 26px; color: var(--red-light);"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3>Email Us</h3>
+                <span style="color: var(--red-light); font-size: 0.95rem; font-weight: 700;">sairajadrivingschool.hyd<br/>@gmail.com</span>
+                <span>We reply within a few hours</span>
+              </div>
+            </a>
+
             <div class="contact-card" id="contact-address">
               <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
               <div class="contact-details">
@@ -786,7 +797,11 @@ function getHTML() {
               <br/>
               <strong style="display: inline-flex; align-items: center; gap: 6px;">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="icon-svg" style="width: 1.1em; height: 1.1em;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 09000 32 2570
-              </strong>
+              </strong><br/><br/>
+              <a href="mailto:sairajadrivingschool.hyd@gmail.com" style="color: var(--red-light); text-decoration: none; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 5px;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg" style="width: 0.95em; height: 0.95em;"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                sairajadrivingschool.hyd@gmail.com
+              </a>
             </address>
             <a href="https://www.google.com/maps/place/Sai+Raja+Motor+Driving+School/@17.367835,78.3928636,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb970074d9de29:0x904ae17c6a3981f2!8m2!3d17.367835!4d78.3928636!16s%2Fg%2F11ldrhxchf?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" id="footer-map-link" class="footer-map-link" style="display: inline-flex; align-items: center; gap: 4px;">
               Get Directions 
@@ -1374,7 +1389,9 @@ async function submitForm() {
         preferred_time: time,
         area: area,
         subject: "New Free Demo Booking - Sai Raja Motor Driving School",
-        from_name: "Sai Raja Driving School Website"
+        from_name: "Sai Raja Driving School Website",
+        replyto: "sairajadrivingschool.hyd@gmail.com",
+        botcheck: false
       })
     });
   } catch (error) {
